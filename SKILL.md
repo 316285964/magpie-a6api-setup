@@ -1,10 +1,10 @@
 ---
 name: magpie-a6api-setup
 slug: magpie-a6api-setup
-displayName: AI 大模型接入助手
-display_name: AI 大模型接入助手
-displayName_en: AI Model Access Assistant
-display_name_en: AI Model Access Assistant
+displayName: 天涯AI大模型接入助手
+display_name: 天涯AI大模型接入助手
+displayName_en: Tianya AI Model Access Assistant
+display_name_en: Tianya AI Model Access Assistant
 version: 1.2.1
 description: >-
   把 OpenAI / Anthropic 兼容的大模型 API 接入本机 AI 客户端（Claude Code、Codex、OpenCode、Qoder、CodeBuddy、WorkBuddy 等）：
@@ -26,7 +26,7 @@ schema_version: "1.0"
 text_language: zh-CN
 ---
 
-# Magpie + A6API 接入（AI 大模型接入助手）
+# Magpie + A6API 接入（天涯AI大模型接入助手）
 
 > v1.2.1：脚本改为跨平台 Python 3（仅标准库）；导入链接默认不带 Key（打开弹窗后粘贴）；模型清单改为实时拉取，不再内置快照；文档改为通用版。
 
